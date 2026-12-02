@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách Quyền riêng tư — Block Block | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #08111e;
+      --card: #0f1d30;
+      --border: rgba(56, 189, 248, 0.16);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent2: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #060d18 0%, #0b1829 60%, #092624 100%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 28px 22px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; color: #fff; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #052e16;
+      border-color: var(--accent);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--accent2);
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(148, 163, 184, 0.15);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    a { color: var(--accent2); }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">100% OFFLINE · ZERO DATA COLLECTION</div>
+      <h1>Block Block — Chính sách Quyền riêng tư / Privacy Policy</h1>
+      <div class="meta">
+        Nhà phát triển (Developer): <strong>Tingdev</strong> · Package: <code>com.congtyai.blockblock</code> · Cập nhật: <strong>02/12/2026</strong>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchLang('vi', this)">Tiếng Việt</button>
+        <button class="tab-btn" onclick="switchLang('en', this)">English</button>
+      </div>
+    </header>
+
+    <div id="lang-vi">
+      <section>
+        <h2>1. Cam kết không thu thập dữ liệu</h2>
+        <p>
+          <strong>Block Block</strong> là ứng dụng tường lửa chặn cuộc gọi rác hoạt động <strong>100% cục bộ (Offline)</strong> ngay trên điện thoại của bạn.
+          Ứng dụng không yêu cầu đăng nhập, không chứa quảng cáo, không tích hợp SDK theo dõi và <strong>không thu thập, lưu trữ hay truyền tải bất kỳ dữ liệu cá nhân, số điện thoại, lịch sử cuộc gọi hoặc danh bạ nào</strong> lên máy chủ bên ngoài.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Quyền hệ thống & Mục đích sử dụng</h2>
+        <ul>
+          <li><strong>Vai trò Sàng lọc cuộc gọi (<code>CallScreeningService</code> / <code>ROLE_CALL_SCREENING</code>):</strong> Quyền cốt lõi do Android cấp để kiểm tra số gọi đến ngay trên thiết bị dựa theo các quy tắc bạn tự thiết lập (đầu số, đuôi số, số ẩn, danh sách cho phép) và tự động từ chối cuộc gọi khớp quy tắc.</li>
+          <li><strong>Quyền Danh bạ (<code>READ_CONTACTS</code> — Tùy chọn):</strong> Chỉ được sử dụng cục bộ trên thiết bị nếu bạn bật quy tắc <em>"Chặn số lạ ngoài danh bạ"</em> hoặc để hiển thị tên liên hệ trong lịch sử chặn. Danh bạ không bao giờ rời khỏi thiết bị của bạn.</li>
+          <li><strong>Quyền Thông báo (<code>POST_NOTIFICATIONS</code> — Tùy chọn):</strong> Dùng để hiển thị thông báo trên thiết bị khi một cuộc gọi rác bị chặn (nếu bạn chọn chế độ <em>Có thông báo</em> cho quy tắc).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Lưu trữ cục bộ, Dùng thử 7 ngày & Thanh toán Google Play</h2>
+        <p>
+          Toàn bộ quy tắc chặn, danh sách cho phép (Whitelist) và lịch sử chặn được lưu trong cơ sở dữ liệu nội bộ trên máy (Room Database) với cấu hình <code>allowBackup="false"</code>.
+          Khi bạn chủ động dùng tính năng <strong>Sao lưu / Khôi phục JSON</strong>, tệp được lưu hoặc đọc trực tiếp tại thư mục bạn tự chọn qua trình chọn tệp hệ thống (SAF).
+        </p>
+        <p style="margin-top:10px;">
+          Ứng dụng miễn phí dùng thử đầy đủ tính năng trong <strong>7 ngày đầu tiên</strong>. Việc nâng cấp gói <strong>VIP Vĩnh viễn (mua 1 lần)</strong> và khôi phục giao dịch được xử lý an toàn hoàn toàn qua <strong>Google Play Billing</strong>; Block Block không tự thu thập hay lưu trữ thông tin thẻ ngân hàng của bạn.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Quyền kiểm soát & Liên hệ</h2>
+        <p>
+          Bạn có thể xóa lịch sử chặn, xóa quy tắc, thu hồi quyền hoặc gỡ cài đặt ứng dụng bất cứ lúc nào để xóa sạch toàn bộ dữ liệu cục bộ.
+          Mọi thắc mắc xin liên hệ: <a href="mailto:vudinh283dev@gmail.com">vudinh283dev@gmail.com</a>.
+        </p>
+      </section>
+    </div>
+
+    <div id="lang-en" class="hidden">
+      <section>
+        <h2>1. Zero Data Collection Commitment</h2>
+        <p>
+          <strong>Block Block</strong> is an on-device call firewall that operates <strong>100% offline</strong>.
+          The app requires no account, displays no ads, includes no analytics or tracking SDKs, and <strong>never collects, stores, sells, or transmits any personal data, phone numbers, call logs, or contacts</strong> to any external server.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Permissions & Purpose</h2>
+        <ul>
+          <li><strong>Call Screening Role (<code>CallScreeningService</code> / <code>ROLE_CALL_SCREENING</code>):</strong> Core Android system role used locally on your device to evaluate incoming numbers against your own rules (prefix, suffix, length, pattern, unknown callers, whitelist) and block unwanted calls.</li>
+          <li><strong>Contacts Permission (<code>READ_CONTACTS</code> — Optional):</strong> Accessed solely on-device when you enable the <em>"Unknown numbers not in contacts"</em> rule or to show a saved contact name in your local block log. Your contacts never leave your device.</li>
+          <li><strong>Notifications Permission (<code>POST_NOTIFICATIONS</code> — Optional):</strong> Used locally to notify you when a call is blocked if you configure a rule to show notifications.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Local Storage, 7-Day Trial & Google Play Billing</h2>
+        <p>
+          All blocking rules, whitelist entries, and block history records are stored locally on your device with Android cloud auto-backup disabled (<code>allowBackup="false"</code>).
+          When you manually use <strong>JSON Backup & Restore</strong>, files are written to or read from the location you explicitly select via the system file picker.
+        </p>
+        <p style="margin-top:10px;">
+          Block Block includes a full-featured <strong>7-day free trial</strong>. Upgrading to the one-time <strong>VIP Lifetime</strong> unlock or restoring a previous purchase is handled exclusively by <strong>Google Play Billing</strong>; we never collect or store any payment card information.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Your Control & Contact</h2>
+        <p>
+          You can clear history, delete rules, revoke permissions, or uninstall the app at any time to permanently erase all local data.
+          Contact developer <strong>Tingdev</strong> at: <a href="mailto:vudinh283dev@gmail.com">vudinh283dev@gmail.com</a>.
+        </p>
+      </section>
+    </div>
+
+    <footer>
+      © 2026 Tingdev — Block Block Call Firewall
+    </footer>
+  </div>
+
+  <script>
+    function switchLang(lang, btn) {
+      document.getElementById('lang-vi').classList.toggle('hidden', lang !== 'vi');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
